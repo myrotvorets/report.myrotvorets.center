@@ -33,7 +33,7 @@
     "babel-loader": "^10.1.1",
     "copy-webpack-plugin": "^14.0.0",
     "css-loader": "^7.1.5",
-    "cssnano": "^9.9.0",
+    "cssnano": "^10.0.0",
     "eslint-formatter-gha": "^2.0.1",
     "fork-ts-checker-webpack-plugin": "^9.1.0",
     "glob": "^15.0.0",
